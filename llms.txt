@@ -1,13 +1,29 @@
 # Build with Babu
 
-> Senior Technical SEO, Answer Engine Optimization (AEO), and Generative Engine Optimization (GEO) advisory helping B2B and B2C brands get crawled by Google and cited by ChatGPT, Gemini, Perplexity, and Google AI Overviews.
+> AI Transformation Advisory, Technical SEO, Answer Engine Optimization (AEO), and Generative Engine Optimization (GEO) led by Babu (IIT M.Tech in AI, MBA in Marketing, 15 years in Consumer Electronics, 5 years in Services). Helping CXOs, founders, and institutions move from disconnected AI adoption to measurable operational transformation and AI Search visibility.
 
 ## Core Focus
+- AI Transformation & Workflow Redesign (moving enterprises beyond seat licenses to P&L-linked production systems)
 - Forensic Technical SEO (crawl budget, server log analysis, JavaScript rendering, Core Web Vitals)
 - Connected JSON-LD Entity Graph Engineering (Organization, Person, Product, Service, FAQPage)
 - Answer-First Commercial Page Architecture (comparison matrices, specification hubs, citation-ready proof)
 - AI Search Share-of-Voice Telemetry across ChatGPT Search, Gemini, Perplexity, and Google AI Overviews
-- Direct senior execution with zero junior handoffs across B2B SaaS, industrial manufacturing, EPC, healthcare, and D2C brands
+- Direct senior execution with zero junior handoffs across 300+ startups & MSMEs and initiatives for Philips, Godrej, Blue Star, Panasonic, and IFB
+
+## Services
+- Page: https://bobtech-iit.github.io/buildwithbabu/services/ (mirror: https://bobtech-iit.github.io/services/)
+- **SMB & Enterprise AI Implementation (Hands-On Advisory & Execution):** Rapid workflow prototyping with Google AI Studio and practical team rollout on Google Workspace with Gemini. Positioned transparently as independent hands-on implementation and advisory (no claimed vendor partner badges).
+- **University & Engineering College AIRDC Cell Mentoring:** Dedicated AI Research & Development Cell (AIRDC) setup for Tier C and Tier D engineering colleges—covering curriculum alignment, faculty enablement, student mentorship, and industry-grade applied AI capstones.
+
+## CXO AI Transformation & SEO Guides
+- Blog Hub: https://bobtech-iit.github.io/buildwithbabu/blog/ (mirror: https://bobtech-iit.github.io/blog/)
+- **The Copilot Tax: Why AI Adoption Is Not AI Transformation** — Why buying Copilot licenses without redesigning workflows creates hidden operating overhead: https://bobtech-iit.github.io/buildwithbabu/blog/?post=the-copilot-tax-why-ai-adoption-is-not-transformation
+- **Why AI Projects Die Between the Engineer and the Marketer** — Bridging technical model reality (IIT AI M.Tech lens) and commercial GTM adoption (MBA Marketing lens): https://bobtech-iit.github.io/buildwithbabu/blog/?post=why-ai-projects-die-between-engineer-and-marketer
+- **What 15 Years in Consumer Electronics Taught Me About AI Hype** — Supply-chain, margin, and dealer-floor discipline applied to separating durable AI systems from demos: https://bobtech-iit.github.io/buildwithbabu/blog/?post=15-years-consumer-electronics-taught-me-about-ai-hype
+- **Same AI Budget, Two Different Games: Hardware vs. Services** — Why SKU/inventory businesses and high-touch service firms need completely different AI architectures: https://bobtech-iit.github.io/buildwithbabu/blog/?post=same-ai-budget-hardware-vs-services-playbook
+- **Kill Pilot Purgatory: Why 30-Day Production Wins Beat Endless AI Demos** — Replacing unmeasured sandboxes with narrow, governed production workflows: https://bobtech-iit.github.io/buildwithbabu/blog/?post=kill-pilot-purgatory-production-wins-over-ai-demos
+- **The CFO's 2026 Shift: From Seat Count to Cost-Per-Outcome** — Auditing AI spend on unit economics, cycle time, and margin impact instead of license headcount: https://bobtech-iit.github.io/buildwithbabu/blog/?post=cfo-2026-shift-seat-count-to-cost-per-outcome
+- **The 3-Step Diagnostic I Run Before Any Company Spends a Dollar on AI** — Workflow bottleneck mapping, data readiness, and P&L unit-economics gating before vendor spend: https://bobtech-iit.github.io/buildwithbabu/blog/?post=three-step-diagnostic-before-spending-dollar-on-ai
 
 ## Free Open Technical Resource Vault
 - 100-Point SEO & AI Search (AEO) Audit Scorecard (.xlsx)
@@ -20,7 +36,10 @@
 - Whitepaper 03: Digital Transformation for Startups & MSMEs (.pdf)
 - 30/60/90-Day GTM Launch & Growth Engine Template (.xlsx)
 
-## Contact
-- Email: buildwithbabu@hotmail.com
+## Canonical Endpoints & Contact
+- Primary GitHub Pages Subpath: https://bobtech-iit.github.io/buildwithbabu/
+- Root Mirror: https://bobtech-iit.github.io/
+- Custom Domain Reference: https://buildwithbabu.com/
 - Direct Booking: https://topmate.io/buildwithbabu
-- Website: https://buildwithbabu.com/
+- LinkedIn: https://www.linkedin.com/in/buildwithbabu/
+- Email: buildwithbabu@hotmail.com

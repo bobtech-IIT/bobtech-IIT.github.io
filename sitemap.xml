@@ -2,14 +2,122 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://bobtech-iit.github.io/buildwithbabu/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://bobtech-iit.github.io/buildwithbabu/services/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://bobtech-iit.github.io/buildwithbabu/blog/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://bobtech-iit.github.io/buildwithbabu/blog/?post=the-copilot-tax-why-ai-adoption-is-not-transformation</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://bobtech-iit.github.io/buildwithbabu/blog/?post=why-ai-projects-die-between-engineer-and-marketer</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://bobtech-iit.github.io/buildwithbabu/blog/?post=15-years-consumer-electronics-taught-me-about-ai-hype</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://bobtech-iit.github.io/buildwithbabu/blog/?post=same-ai-budget-hardware-vs-services-playbook</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://bobtech-iit.github.io/buildwithbabu/blog/?post=kill-pilot-purgatory-production-wins-over-ai-demos</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://bobtech-iit.github.io/buildwithbabu/blog/?post=cfo-2026-shift-seat-count-to-cost-per-outcome</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://bobtech-iit.github.io/buildwithbabu/blog/?post=three-step-diagnostic-before-spending-dollar-on-ai</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://bobtech-iit.github.io/buildwithbabu/blog/?post=how-to-rank-in-google-ai-mode-2026</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://bobtech-iit.github.io/buildwithbabu/blog/?post=why-80-percent-of-service-websites-fail-to-convert</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://bobtech-iit.github.io/buildwithbabu/blog/?post=chatgpt-recommendations-how-businesses-get-cited</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://bobtech-iit.github.io/buildwithbabu/blog/?post=digital-transformation-for-startups-and-msmes</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://bobtech-iit.github.io/buildwithbabu/blog/?post=technical-seo-checklist-for-non-technical-founders</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://bobtech-iit.github.io/buildwithbabu/blog/?post=json-ld-entity-graphs-explained-simply</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://bobtech-iit.github.io/buildwithbabu/blog/?post=ga4-metrics-that-actually-matter-for-leads</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://bobtech-iit.github.io/buildwithbabu/blog/?post=local-seo-winning-google-maps-and-ai-recommendations</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://bobtech-iit.github.io/buildwithbabu/blog/?post=core-web-vitals-why-speed-wins-mobile-leads</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://bobtech-iit.github.io/buildwithbabu/blog/?post=90-day-gtm-engine-using-linkedin-and-ai-search</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
 </urlset>

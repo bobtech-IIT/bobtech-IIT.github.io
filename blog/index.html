@@ -5,6 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Blog | Build With Babu — AI Search, Technical SEO &amp; Growth Insights</title>
   <meta name="description" content="Plain-English guides grounded in real field experience: Google AI Mode, ChatGPT recommendations, Technical SEO, CRO, GA4, and GTM strategies for founders and MSMEs." />
+  <link rel="canonical" href="https://bobtech-iit.github.io/buildwithbabu/blog/" />
+  <meta property="og:title" content="Blog | Build With Babu — AI Search, Technical SEO &amp; Growth Insights" />
+  <meta property="og:description" content="Plain-English guides grounded in real field experience: Google AI Mode, ChatGPT recommendations, Technical SEO, CRO, GA4, and GTM strategies for founders and MSMEs." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://bobtech-iit.github.io/buildwithbabu/blog/" />
+  <meta property="og:image" content="../assets/hero-ai-search.jpg" />
   <link rel="icon" type="image/svg+xml" href="../assets/brand/favicon.svg" />
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -46,7 +52,7 @@
     <div class="max-w-7xl mx-auto rounded-2xl border border-white/10 bg-[#070E1C]/80 backdrop-blur-xl px-4 sm:px-6 h-16 flex items-center justify-between gap-4 shadow-2xl shadow-black/45">
       <a href="../" class="flex items-center gap-3 cursor-pointer focus-ring rounded-lg">
         <span class="w-9 h-9 rounded-xl border border-emerald-400/35 bg-[#0A1426] flex items-center justify-center">
-          <img src="../assets/brand/logo-mark.svg" alt="Build With Babu logo mark" class="w-6 h-6" />
+          <img src="../assets/brand/logo-mark.svg" alt="Build With Babu logo mark" width="24" height="24" class="w-6 h-6" />
         </span>
         <span class="leading-none">
           <span class="block font-display text-[17px] tracking-tight text-white">
@@ -57,14 +63,31 @@
           <span class="block text-[9.5px] font-semibold text-slate-400 tracking-[0.22em] uppercase mt-1">Insights &amp; Guides</span>
         </span>
       </a>
-      <nav class="hidden md:flex items-center gap-7 text-[13px] font-medium text-slate-300">
+      <nav class="hidden md:flex items-center gap-7 text-[13px] font-medium text-slate-300" aria-label="Primary navigation">
         <a href="../" class="hover:text-emerald-300 transition-colors">Home</a>
-        <a href="./" class="text-emerald-300 font-semibold">Blog</a>
+        <a href="../services/" class="hover:text-emerald-300 transition-colors">Services</a>
+        <a href="./" class="text-emerald-300 font-semibold" aria-current="page">Blog</a>
         <a href="../#vault" class="hover:text-emerald-300 transition-colors">Free Audit Kit</a>
       </nav>
-      <a href="../admin/" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl border border-white/15 bg-white/5 hover:border-emerald-400/50 text-slate-200 font-semibold text-xs transition-colors focus-ring">
-        Admin Studio
-      </a>
+      <div class="flex items-center gap-2">
+        <a href="../admin/" class="hidden sm:inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl border border-white/15 bg-white/5 hover:border-emerald-400/50 text-slate-200 font-semibold text-xs transition-colors focus-ring">
+          Admin Studio
+        </a>
+        <button type="button" onclick="toggleMobileNav()" id="mobileNavBtn" class="md:hidden p-1.5 rounded-lg border border-white/15 text-slate-300 cursor-pointer focus-ring" aria-label="Toggle navigation menu" aria-expanded="false">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div id="mobileNav" class="hidden md:hidden max-w-7xl mx-auto mt-2 rounded-2xl border border-white/10 bg-[#0A1222]/95 backdrop-blur-xl p-3 shadow-2xl">
+      <div class="grid grid-cols-2 gap-2 text-xs font-semibold">
+        <a href="../" onclick="toggleMobileNav()" class="px-3 py-2.5 rounded-xl bg-slate-900 text-slate-200 hover:text-emerald-300">Home</a>
+        <a href="../services/" onclick="toggleMobileNav()" class="px-3 py-2.5 rounded-xl bg-slate-900 text-slate-200 hover:text-emerald-300">Services</a>
+        <a href="./" onclick="toggleMobileNav()" class="px-3 py-2.5 rounded-xl bg-emerald-500/15 border border-emerald-500/30 text-emerald-300">Blog</a>
+        <a href="../#vault" onclick="toggleMobileNav()" class="px-3 py-2.5 rounded-xl bg-slate-900 text-cyan-300 hover:text-emerald-300">Free Audit Kit</a>
+        <a href="../admin/" onclick="toggleMobileNav()" class="col-span-2 px-3 py-2.5 rounded-xl bg-slate-900 text-slate-300 hover:text-emerald-300 text-center">Admin Studio</a>
+      </div>
     </div>
   </header>
 
@@ -91,7 +114,7 @@
       </a>
       <div class="rounded-3xl border border-white/10 bg-[#0C1425] overflow-hidden shadow-2xl">
         <div id="articleHeroWrap" class="hidden aspect-[16/9] w-full overflow-hidden bg-[#080F1D] border-b border-slate-800">
-          <img id="articleHeroImg" src="" alt="" class="w-full h-full object-cover" />
+          <img id="articleHeroImg" src="" alt="" width="1344" height="756" fetchpriority="high" decoding="async" class="w-full h-full object-cover" />
         </div>
         <div class="p-6 sm:p-10">
           <div id="articleMeta" class="flex flex-wrap items-center gap-3 text-xs text-slate-400 mb-4"></div>
@@ -100,7 +123,7 @@
 
           <!-- E-E-A-T Author Box -->
           <div class="mt-10 pt-6 border-t border-slate-800 flex flex-col sm:flex-row items-start sm:items-center gap-4">
-            <img src="../assets/babu-headshot.jpg" alt="Babu — SEO &amp; AI Search Strategist" class="w-16 h-16 rounded-2xl object-cover object-top border border-emerald-400/40 shrink-0" />
+            <img src="../assets/babu-headshot-avatar.webp" alt="Babu — SEO &amp; AI Search Strategist" width="64" height="64" loading="lazy" decoding="async" class="w-16 h-16 rounded-2xl object-cover object-top border border-emerald-400/40 shrink-0" />
             <div class="flex-1">
               <div class="font-display font-bold text-sm text-white">Written by Babu <span class="text-emerald-400 font-semibold">· Build With Babu</span></div>
               <p class="text-xs text-slate-300 mt-1 leading-relaxed">Helped 300+ startups &amp; MSMEs grow online and worked on digital initiatives for Philips, Godrej, Blue Star, Panasonic, IFB &amp; international brands. Certified by Semrush Academy (u9cmxbu2bbi6) &amp; GA4.</p>
@@ -122,7 +145,13 @@
 
   <footer class="border-t border-slate-800/80 bg-[#040811] py-8">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
-      <div class="text-xs text-slate-500">© 2026 Build With Babu.</div>
+      <div class="flex flex-wrap items-center justify-center sm:justify-start gap-x-5 gap-y-2 text-xs text-slate-400">
+        <span class="text-slate-500">© 2026 Build With Babu.</span>
+        <a href="../" class="hover:text-emerald-300 transition-colors">Home</a>
+        <a href="../services/" class="hover:text-emerald-300 transition-colors">Services</a>
+        <a href="./" class="hover:text-emerald-300 transition-colors">Blog</a>
+        <a href="../#vault" class="hover:text-emerald-300 transition-colors">Free Audit Kit</a>
+      </div>
       <div id="blogSocialBar" class="flex items-center gap-2.5"></div>
     </div>
   </footer>
@@ -138,6 +167,14 @@
       email: { label: 'Email', svg: '<svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>' }
     };
 
+    function toggleMobileNav() {
+      const m = document.getElementById('mobileNav');
+      const btn = document.getElementById('mobileNavBtn');
+      if (!m) return;
+      m.classList.toggle('hidden');
+      if (btn) btn.setAttribute('aria-expanded', String(!m.classList.contains('hidden')));
+    }
+
     let allPosts = [];
 
     function imgSrc(url) {
@@ -152,7 +189,7 @@
         <a href="?post=${encodeURIComponent(p.slug)}" class="group rounded-2xl border border-slate-800 bg-[#0C1425] overflow-hidden flex flex-col justify-between hover:border-emerald-400/50 transition-colors">
           <div>
             <div class="aspect-[16/9] w-full overflow-hidden bg-[#080F1D] border-b border-slate-800/80">
-              <img src="${imgSrc(p.image)}" alt="${p.title}" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+              <img src="${imgSrc(p.image)}" alt="${p.title}" width="1344" height="756" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
             </div>
             <div class="p-5">
               <div class="flex items-center justify-between gap-2 text-[10.5px] mb-2.5">
