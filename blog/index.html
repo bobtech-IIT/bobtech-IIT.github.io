@@ -70,9 +70,6 @@
         <a href="../#vault" class="hover:text-emerald-300 transition-colors">Free Audit Kit</a>
       </nav>
       <div class="flex items-center gap-2">
-        <a href="../admin/" class="hidden sm:inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl border border-white/15 bg-white/5 hover:border-emerald-400/50 text-slate-200 font-semibold text-xs transition-colors focus-ring">
-          Admin Studio
-        </a>
         <button type="button" onclick="toggleMobileNav()" id="mobileNavBtn" class="md:hidden p-1.5 rounded-lg border border-white/15 text-slate-300 cursor-pointer focus-ring" aria-label="Toggle navigation menu" aria-expanded="false">
           <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
         </button>
@@ -86,7 +83,6 @@
         <a href="../services/" onclick="toggleMobileNav()" class="px-3 py-2.5 rounded-xl bg-slate-900 text-slate-200 hover:text-emerald-300">Services</a>
         <a href="./" onclick="toggleMobileNav()" class="px-3 py-2.5 rounded-xl bg-emerald-500/15 border border-emerald-500/30 text-emerald-300">Blog</a>
         <a href="../#vault" onclick="toggleMobileNav()" class="px-3 py-2.5 rounded-xl bg-slate-900 text-cyan-300 hover:text-emerald-300">Free Audit Kit</a>
-        <a href="../admin/" onclick="toggleMobileNav()" class="col-span-2 px-3 py-2.5 rounded-xl bg-slate-900 text-slate-300 hover:text-emerald-300 text-center">Admin Studio</a>
       </div>
     </div>
   </header>
@@ -151,6 +147,9 @@
         <a href="../services/" class="hover:text-emerald-300 transition-colors">Services</a>
         <a href="./" class="hover:text-emerald-300 transition-colors">Blog</a>
         <a href="../#vault" class="hover:text-emerald-300 transition-colors">Free Audit Kit</a>
+        <a href="../admin/" aria-label="Settings" title="Settings" class="text-slate-700 hover:text-slate-400 transition-colors ml-1">
+          <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c0 .66.39 1.26 1 1.51h.09a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+        </a>
       </div>
       <div id="blogSocialBar" class="flex items-center gap-2.5"></div>
     </div>
